@@ -6,6 +6,10 @@
 
 61 个效果逐个实渲染，全片 4 分 04 秒。示例文字、数值和媒体均为演示内容。
 
+https://github.com/user-attachments/assets/f63ee476-aae1-4fef-aff0-c6dc829cd290
+
+[下载完整 MP4](https://github.com/zhuyusong/video-motion-components/releases/download/v0.2.0/video-motion-components-full-demo.mp4)
+
 ## 调用渲染器
 
 将 `renderer.js` 放在网页的同一目录，用浏览器通过 HTTP 打开页面。
